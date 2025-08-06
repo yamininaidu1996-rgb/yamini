@@ -1,0 +1,25 @@
+body {
+  background: gray;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', Courier, monospace;
+}
+.feedback-card {
+  max-width: 500px;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgb(3, 109, 47);
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+.btn-submit {
+  background: pink;
+  color: rgb(14, 13, 13);
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
